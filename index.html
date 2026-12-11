@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2018 Jeep® Wrangler Unlimited (JLU) | Trail-Rated® Build & Technical Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --jeep-black: #111111;
+            --jeep-charcoal: #1c1d1f;
+            --jeep-dark-surface: #232528;
+            --jeep-white: #ffffff;
+            --jeep-offwhite: #f5f5f3;
+            --jeep-light-gray: #e6e6e4;
+            --jeep-border: #d8d8d6;
+            --jeep-text-dark: #141414;
+            --jeep-text-muted: #5a5d62;
+            --jeep-gold: #ffba00;
+            --jeep-gold-hover: #e5a700;
+            --jeep-trail-green: #2c4c3b;
+            --jeep-trail-red: #b91c1c;
+            --font-display: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--jeep-text-dark);
+            background-color: var(--jeep-white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Primary Brand Top Navigation */
+        .brand-nav {
+            background-color: var(--jeep-black);
+            color: var(--jeep-white);
+            padding: 0 2rem;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        .brand-logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .jeep-wordmark {
+            font-family: var(--font-display);
+            font-weight: 900;
+            font-size: 1.65rem;
+            letter-spacing: -0.03em;
+            color: var(--jeep-white);
+            text-transform: lowercase;
+        }
+
+        .seven-slot-icon {
+            display: inline-flex;
+            gap: 3px;
+            align-items: center;
+            padding: 4px 7px;
+            background: #1f1f1f;
+            border-radius: 3px;
+            border: 1px solid #333;
+        }
+
+        .seven-slot-icon span {
+            width: 3px;
+            height: 14px;
+            background-color: var(--jeep-gold);
+            border-radius: 1px;
+        }
+
+        .brand-meta {
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #b0b3b8;
+        }
+
+        /* Sticky Model Sub-Navigation Bar (Jeep.com style) */
+        .sub-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--jeep-white);
+            border-bottom: 1px solid var(--jeep-border);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+            padding: 0 2rem;
+        }
+
+        .sub-nav-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+
+        .model-title-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            white-space: nowrap;
+        }
+
+        .model-year {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--jeep-text-muted);
+        }
+
+        .model-name {
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 1.05rem;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+        }
+
+        .sub-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+
+        .sub-links::-webkit-scrollbar {
+            display: none;
+        }
+
+        .sub-links a {
+            text-decoration: none;
+            color: var(--jeep-text-dark);
+            font-size: 0.82rem;
+            font-weight: 600;
+            white-space: nowrap;
+            padding: 17px 0;
+            border-bottom: 3px solid transparent;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .sub-links a:hover {
+            border-bottom-color: var(--jeep-gold);
+            color: #000;
+        }
+
+        .nav-cta-btn {
+            background-color: var(--jeep-gold);
+            color: var(--jeep-black);
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 0.74rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 0.6rem 1.15rem;
+            border-radius: var(--radius-sm);
+            white-space: nowrap;
+            transition: background-color 0.2s, transform 0.15s;
+        }
+
+        .nav-cta-btn:hover {
+            background-color: var(--jeep-gold-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Editorial Hero Showcase */
+        .hero-section {
+            background: linear-gradient(135deg, #111214 0%, #1d2024 55%, #262b30 100%);
+            color: var(--jeep-white);
+            padding: 4.5rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .trail-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: rgba(255, 186, 0, 0.14);
+            border: 1px solid rgba(255, 186, 0, 0.45);
+            color: var(--jeep-gold);
+            font-family: var(--font-display);
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.35rem 0.8rem;
+            border-radius: 2px;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-section h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.1rem, 4vw, 3.35rem);
+            font-weight: 900;
+            line-height: 1.08;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            margin-bottom: 1.1rem;
+        }
+
+        .hero-lead {
+            font-size: 1.05rem;
+            color: #d1d5db;
+            max-width: 620px;
+            margin-bottom: 2rem;
+            line-height: 1.65;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn-gold {
+            background-color: var(--jeep-gold);
+            color: var(--jeep-black);
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 0.82rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 0.95rem 1.75rem;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s;
+            display: inline-block;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--jeep-gold-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light {
+            background-color: transparent;
+            color: var(--jeep-white);
+            border: 2px solid rgba(255,255,255,0.4);
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 0.82rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 0.9rem 1.75rem;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s;
+            display: inline-block;
+        }
+
+        .btn-outline-light:hover {
+            border-color: var(--jeep-white);
+            background-color: rgba(255,255,255,0.08);
+        }
+
+        /* Hero Spec Card (Right Column) */
+        .hero-spec-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+        }
+
+        .hero-spec-card-title {
+            font-family: var(--font-display);
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--jeep-gold);
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .hero-stat-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 0.7rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            gap: 1rem;
+        }
+
+        .hero-stat-row:last-child {
+            border-bottom: none;
+        }
+
+        .hero-stat-label {
+            font-size: 0.82rem;
+            color: #9ca3af;
+            font-weight: 500;
+        }
+
+        .hero-stat-val {
+            font-family: var(--font-display);
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--jeep-white);
+            text-align: right;
+        }
+
+        /* KPI Strip Below Hero */
+        .kpi-strip {
+            background-color: var(--jeep-offwhite);
+            border-bottom: 1px solid var(--jeep-border);
+            padding: 1.75rem 2rem;
+        }
+
+        .kpi-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .kpi-item {
+            border-left: 3px solid var(--jeep-gold);
+            padding-left: 1rem;
+        }
+
+        .kpi-num {
+            font-family: var(--font-display);
+            font-size: 1.55rem;
+            font-weight: 900;
+            color: var(--jeep-black);
+            line-height: 1.15;
+        }
+
+        .kpi-desc {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--jeep-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-top: 0.2rem;
+        }
+
+        /* Standard Editorial Sections */
+        .section-block {
+            padding: 4.5rem 2rem;
+        }
+
+        .section-block.bg-offwhite {
+            background-color: var(--jeep-offwhite);
+        }
+
+        .section-block.bg-dark {
+            background-color: var(--jeep-black);
+            color: var(--jeep-white);
+        }
+
+        .section-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            font-family: var(--font-display);
+            font-size: 0.76rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--jeep-trail-green);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .bg-dark .eyebrow {
+            color: var(--jeep-gold);
+        }
+
+        .section-heading {
+            font-family: var(--font-display);
+            font-size: clamp(1.7rem, 3vw, 2.4rem);
+            font-weight: 900;
+            letter-spacing: -0.015em;
+            text-transform: uppercase;
+            margin-bottom: 0.85rem;
+            line-height: 1.15;
+        }
+
+        .section-subcopy {
+            font-size: 1rem;
+            color: var(--jeep-text-muted);
+            max-width: 780px;
+            margin-bottom: 2.5rem;
+        }
+
+        .bg-dark .section-subcopy {
+            color: #b0b3b8;
+        }
+
+        /* Editorial Cards */
+        .card-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.75rem;
+        }
+
+        .card-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 1.75rem;
+        }
+
+        .jeep-card {
+            background-color: var(--jeep-white);
+            border: 1px solid var(--jeep-border);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            box-shadow: var(--shadow-card);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .jeep-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .bg-dark .jeep-card {
+            background-color: var(--jeep-charcoal);
+            border-color: #2f3237;
+            color: var(--jeep-white);
+        }
+
+        .card-pill {
+            display: inline-block;
+            font-family: var(--font-display);
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.28rem 0.65rem;
+            border-radius: 3px;
+            margin-bottom: 1rem;
+        }
+
+        .pill-gold { background-color: #fff5d6; color: #8a6100; }
+        .pill-green { background-color: #e4f2eb; color: var(--jeep-trail-green); }
+        .pill-red { background-color: #fee2e2; color: var(--jeep-trail-red); }
+        .pill-dark { background-color: #111111; color: #ffffff; }
+        .bg-dark .pill-gold { background-color: rgba(255,186,0,0.18); color: var(--jeep-gold); }
+        .bg-dark .pill-green { background-color: rgba(52,211,153,0.15); color: #6ee7b7; }
+
+        .jeep-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.01em;
+        }
+
+        .jeep-card p {
+            font-size: 0.92rem;
+            color: var(--jeep-text-muted);
+            margin-bottom: 1.15rem;
+        }
+
+        .bg-dark .jeep-card p {
+            color: #b0b3b8;
+        }
+
+        .feature-list {
+            list-style: none;
+            font-size: 0.88rem;
+        }
+
+        .feature-list li {
+            padding: 0.55rem 0;
+            border-top: 1px solid var(--jeep-light-gray);
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+        }
+
+        .bg-dark .feature-list li {
+            border-top-color: #2f3237;
+            color: #d1d5db;
+        }
+
+        .feature-list li::before {
+            content: "■";
+            color: var(--jeep-gold);
+            font-size: 0.65rem;
+            margin-top: 0.35rem;
+            flex-shrink: 0;
+        }
+
+        .feature-list strong {
+            color: var(--jeep-black);
+            font-weight: 700;
+        }
+
+        .bg-dark .feature-list strong {
+            color: var(--jeep-white);
+        }
+
+        /* Callout Banners */
+        .callout-banner {
+            background-color: #fff8e6;
+            border-left: 5px solid var(--jeep-gold);
+            border-radius: var(--radius-sm);
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2rem;
+            font-size: 0.92rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .callout-banner.danger {
+            background-color: #fef2f2;
+            border-left-color: var(--jeep-trail-red);
+        }
+
+        .callout-banner strong {
+            font-family: var(--font-display);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.04em;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .callout-banner.danger strong {
+            color: var(--jeep-trail-red);
+        }
+
+        /* Clean Automotive Specification Tables */
+        .table-container {
+            background-color: var(--jeep-white);
+            border: 1px solid var(--jeep-border);
+            border-radius: var(--radius-md);
+            overflow-x: auto;
+            box-shadow: var(--shadow-card);
+            margin-bottom: 2rem;
+        }
+
+        .jeep-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+
+        .jeep-table thead th {
+            background-color: var(--jeep-black);
+            color: var(--jeep-white);
+            font-family: var(--font-display);
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 1rem 1.15rem;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .jeep-table tbody td {
+            padding: 0.9rem 1.15rem;
+            border-bottom: 1px solid var(--jeep-light-gray);
+            vertical-align: top;
+            color: #2b2d30;
+        }
+
+        .jeep-table tbody tr:nth-child(even) {
+            background-color: #fafaf9;
+        }
+
+        .jeep-table tbody tr:hover {
+            background-color: #fffbeb;
+        }
+
+        .td-bold {
+            font-weight: 700;
+            color: var(--jeep-black);
+        }
+
+        .td-badge {
+            display: inline-block;
+            background-color: var(--jeep-offwhite);
+            border: 1px solid var(--jeep-border);
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 0.78rem;
+            padding: 0.2rem 0.55rem;
+            border-radius: 3px;
+            color: var(--jeep-black);
+            white-space: nowrap;
+        }
+
+        .td-highlight {
+            font-weight: 700;
+            color: var(--jeep-trail-green);
+            white-space: nowrap;
+        }
+
+        .td-warn {
+            font-weight: 700;
+            color: var(--jeep-trail-red);
+        }
+
+        /* Interactive PSI Calculator Widget */
+        .widget-box {
+            background-color: var(--jeep-black);
+            color: var(--jeep-white);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .widget-title {
+            font-family: var(--font-display);
+            font-size: 1rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--jeep-gold);
+            margin-bottom: 0.25rem;
+        }
+
+        .widget-sub {
+            font-size: 0.85rem;
+            color: #b0b3b8;
+        }
+
+        .widget-inputs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: flex-end;
+        }
+
+        .widget-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #d1d5db;
+        }
+
+        .widget-field input {
+            background-color: #232528;
+            border: 1px solid #3f434a;
+            color: var(--jeep-white);
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.6rem 0.8rem;
+            border-radius: var(--radius-sm);
+            width: 115px;
+        }
+
+        .widget-result {
+            background-color: var(--jeep-gold);
+            color: var(--jeep-black);
+            font-family: var(--font-display);
+            font-weight: 900;
+            font-size: 0.95rem;
+            padding: 0.68rem 1.2rem;
+            border-radius: var(--radius-sm);
+            white-space: nowrap;
+        }
+
+        /* Engine Bay Diagram Showcase */
+        .engine-showcase {
+            background-color: var(--jeep-charcoal);
+            border: 1px solid #32363c;
+            border-radius: var(--radius-md);
+            padding: 1.75rem;
+            margin-bottom: 2rem;
+        }
+
+        .engine-showcase-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            font-family: var(--font-display);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #d1d5db;
+        }
+
+        .svg-frame {
+            background-color: #111214;
+            border: 1px solid #2c2f35;
+            border-radius: var(--radius-sm);
+            padding: 1rem;
+            overflow-x: auto;
+        }
+
+        /* Interactive Trim / Mode Tabs */
+        .tab-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tab-btn {
+            background-color: var(--jeep-white);
+            border: 1px solid var(--jeep-border);
+            color: var(--jeep-text-dark);
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.65rem 1.2rem;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            background-color: var(--jeep-black);
+            color: var(--jeep-gold);
+            border-color: var(--jeep-black);
+        }
+
+        /* Official Brand Footer */
+        footer {
+            background-color: var(--jeep-black);
+            color: #9ca3af;
+            padding: 3.5rem 2rem 2.5rem;
+            border-top: 4px solid var(--jeep-gold);
+        }
+
+        .footer-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-copy {
+            font-size: 0.8rem;
+            color: #9ca3af;
+        }
+
+        @media (max-width: 900px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .brand-nav, .sub-nav, .hero-section, .section-block {
+                padding-left: 1.25rem;
+                padding-right: 1.25rem;
+            }
+            .card-grid-2, .card-grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Primary Top Brand Bar -->
+    <header class="brand-nav">
+        <div class="brand-logo-wrap">
+            <span class="jeep-wordmark">jeep</span>
+            <div class="seven-slot-icon" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="brand-meta">Wrangler Unlimited (JLU) &bull; Trail-Rated® Build Portal</span>
+        </div>
+        <div class="brand-meta" style="color: var(--jeep-gold);">Bright White Clearcoat // 3.6L V6</div>
+    </header>
+
+    <!-- Sticky Sub-Navigation Bar (Jeep.com Style) -->
+    <nav class="sub-nav" aria-label="Section Navigation">
+        <div class="sub-nav-inner">
+            <div class="model-title-bar">
+                <span class="model-year">2018</span>
+                <span class="model-name">Wrangler JLU</span>
+            </div>
+            <div class="sub-links">
+                <a href="#overview">Overview &amp; Roof Rig</a>
+                <a href="#open-air">Open-Air &amp; Torx Specs</a>
+                <a href="#engine-bay">3.6L Engine &amp; Fuses</a>
+                <a href="#thermals">Operating Temps</a>
+                <a href="#capability">4x4 &amp; Trail Tech</a>
+                <a href="#terrain-psi">PSI &amp; Extreme Terrain</a>
+                <a href="#specs">Specs &amp; Regearing</a>
+            </div>
+            <a href="#specs" class="nav-cta-btn">Full Spec Matrix</a>
+        </div>
+    </nav>
+
+    <!-- Editorial Hero Showcase -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div>
+                <div class="trail-badge">Trail Rated® 4x4 &bull; Overland Configured</div>
+                <h1>Capability Built For Every Terrain</h1>
+                <p class="hero-lead">
+                    The 2018 Bright White Jeep® Wrangler Unlimited (JLU) outfitted with Green Freedom Panels, 33-inch Toyo Open Country M/T tires, a 3-person Thule Approach M rooftop tent, interior-mounted Starlink Mini, and self-reliant lithium cold-chain power.
+                </p>
+                <div class="hero-actions">
+                    <a href="#terrain-psi" class="btn-gold">Explore Terrain &amp; PSI Guide</a>
+                    <a href="#engine-bay" class="btn-outline-light">Inspect 3.6L V6 Diagram</a>
+                </div>
+            </div>
+
+            <div class="hero-spec-card">
+                <div class="hero-spec-card-title">Vehicle Build Dossier // 2018 JLU</div>
+                <div class="hero-stat-row">
+                    <span class="hero-stat-label">Exterior &amp; Top</span>
+                    <span class="hero-stat-val">Bright White / Green Freedom Panels</span>
+                </div>
+                <div class="hero-stat-row">
+                    <span class="hero-stat-label">Engine &amp; Transmission</span>
+                    <span class="hero-stat-val">3.6L Pentastar® V6 / 850RE 8-Speed</span>
+                </div>
+                <div class="hero-stat-row">
+                    <span class="hero-stat-label">Tires</span>
+                    <span class="hero-stat-val">33" Toyo Open Country M/T</span>
+                </div>
+                <div class="hero-stat-row">
+                    <span class="hero-stat-label">Rooftop Shelter</span>
+                    <span class="hero-stat-val">Thule Approach M (3-Person) + Awning</span>
+                </div>
+                <div class="hero-stat-row">
+                    <span class="hero-stat-label">Comms &amp; Power</span>
+                    <span class="hero-stat-val">Starlink Mini &bull; Jackery &bull; 19QT Fridge</span>
+                </div>
+                <div class="hero-stat-row">
+                    <span class="hero-stat-label">Recorded Odometer</span>
+                    <span class="hero-stat-val">110,000 Miles</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Capability Metrics Strip -->
+    <div class="kpi-strip">
+        <div class="kpi-grid">
+            <div class="kpi-item">
+                <div class="kpi-num">285 HP / 260 LB-FT</div>
+                <div class="kpi-desc">3.6L Pentastar® V6 Output</div>
+            </div>
+            <div class="kpi-item">
+                <div class="kpi-num">21.5 GAL</div>
+                <div class="kpi-desc">4-Door JLU Fuel Tank Capacity</div>
+            </div>
+            <div class="kpi-item">
+                <div class="kpi-num">30 IN @ 5 MPH</div>
+                <div class="kpi-desc">Factory Water Fording Rating</div>
+            </div>
+            <div class="kpi-item">
+                <div class="kpi-num">3,500 LBS</div>
+                <div class="kpi-desc">Max JLU Towing Capacity</div>
+            </div>
+            <div class="kpi-item">
+                <div class="kpi-num">12 – 37 PSI</div>
+                <div class="kpi-desc">Sand-to-Highway Pressure Range</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 01. OVERVIEW, HARD TOP, GREEN PANELS & THULE APPROACH M -->
+    <section class="section-block" id="overview">
+        <div class="section-inner">
+            <span class="eyebrow">01 // Overland Architecture &amp; Payload</span>
+            <h2 class="section-heading">Hard Top, Green Panels &amp; Thule Approach M Setup</h2>
+            <p class="section-subcopy">
+                Balancing modular open-air freedom with an elevated 3-person rooftop shelter, 33-inch mud-terrain spare carrier loads, and off-grid camp electronics.
+            </p>
+
+            <div class="callout-banner danger">
+                <strong>Roof Rack Structural Load Alert:</strong>
+                The factory Mopar hardtop rain-gutter rack is rated to <strong>100 lbs (45 kg) dynamic</strong> (including crossbar weight). Because the <strong>Thule Approach M (3-person)</strong> weighs <strong>128 lbs (58 kg)</strong> dry—before bedding or occupants—do not mount it to rain-gutter bars. Use a body/roll-cage-mounted backbone rack system (e.g., Rhino-Rack Backbone, Maximus-3, or Gobi) that transfers load directly into the steel tub and sport bar.
+            </div>
+
+            <div class="card-grid-3">
+                <article class="jeep-card">
+                    <span class="card-pill pill-gold">Rooftop Shelter</span>
+                    <h3>Thule Approach M &amp; Awning</h3>
+                    <p>
+                        Three-person fold-out overland tent paired with a deployable Thule S/M side awning for rapid camp deployment.
+                    </p>
+                    <ul class="feature-list">
+                        <li><strong>Tent Dry Weight:</strong> 128 lbs (58 kg) / 3-person capacity</li>
+                        <li><strong>Static Sleep Rating:</strong> ~600 lbs (on body-mounted backbone rack)</li>
+                        <li><strong>Center of Gravity:</strong> Adds ~12–14" roof height; reduce speed on off-camber ledges and crosswinds</li>
+                        <li><strong>Camp Galley:</strong> Cast-iron skillets, Dutch ovens &amp; mountain pie irons</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-green">Freedom Top®</span>
+                    <h3>Green Freedom Panels</h3>
+                    <p>
+                        Removable front composite roof panels finished in green, engineered for quick open-sky transitions without tools.
+                    </p>
+                    <ul class="feature-list">
+                        <li><strong>Removal Sequence:</strong> Unlatch and lift <strong>Driver (Left) panel FIRST</strong>, then Passenger (Right) panel</li>
+                        <li><strong>Reinstall Sequence:</strong> Seat <strong>Passenger (Right) panel FIRST</strong>, then overlap Driver (Left) panel</li>
+                        <li><strong>Rack Clearance:</strong> Confirm front rack bar clearance before lifting panels upward off alignment pins</li>
+                        <li><strong>Storage:</strong> Secure upright in padded Mopar storage bag behind rear bench</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-dark">Rig Systems</span>
+                    <h3>33" M/T Tires, Comms &amp; Power</h3>
+                    <p>
+                        Trail-tested tire, lighting, satellite internet, and modular lithium power loadout integrated into the JLU cabin.
+                    </p>
+                    <ul class="feature-list">
+                        <li><strong>Spare Carrier Limit:</strong> Factory tailgate limit is ~50 lbs; a 33" Toyo M/T + wheel (~75–85 lbs) requires tailgate reinforcement</li>
+                        <li><strong>Lighting &amp; Top:</strong> A-pillar roof trail lighting &amp; 3-piece removable hardtop</li>
+                        <li><strong>Satellite Comms:</strong> Starlink Mini mounted on an interior hardtop bracket</li>
+                        <li><strong>Power &amp; Fridge:</strong> Jackery 2000 Pro / v2, Anker SOLIX C300 (288Wh), Jackery 240 &amp; 19QT EUHOMY 12V fridge</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 02. OPEN-AIR FREEDOM: TORX WRENCH SIZES & TORQUE SPECS -->
+    <section class="section-block bg-offwhite" id="open-air">
+        <div class="section-inner">
+            <span class="eyebrow">02 // Open-Air Hardware &amp; Service</span>
+            <h2 class="section-heading">Torx Wrench Sizes, Fasteners &amp; Torque Specs</h2>
+            <p class="section-subcopy">
+                Your center console houses the factory Jeep® tool kit containing a ratchet, <strong>#T50 Torx bit</strong>, <strong>#T40 Torx bit</strong>, and <strong>15mm socket</strong>. Follow exact factory torque limits to protect aluminum door hinges and composite hardtop threads.
+            </p>
+
+            <div class="table-container">
+                <table class="jeep-table">
+                    <thead>
+                        <tr>
+                            <th>Assembly / Component</th>
+                            <th>Wrench / Bit Size</th>
+                            <th>Fastener Count &amp; Location</th>
+                            <th>Factory Torque Spec</th>
+                            <th>Procedure &amp; Trail Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td-bold">Front &amp; Rear Doors (Hinge Pins)</td>
+                            <td><span class="td-badge">#T50 Torx</span></td>
+                            <td>2 bottom hinge pin bolts per door (8 total on JLU)</td>
+                            <td class="td-highlight">7.5 ft-lb (90 in-lb) MAX</td>
+                            <td>Lower windows first; unclip wiring harness &amp; fabric strap inside kick panel before lifting door straight up.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Door Check Arm (Center Strap)</td>
+                            <td><span class="td-badge">#T40 Torx</span></td>
+                            <td>1 bolt per door at body pillar bracket</td>
+                            <td class="td-highlight">20 ft-lb (240 in-lb)</td>
+                            <td>Remove bolt so door swings freely; push metal check arm into door shell before closing or lifting door.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Hardtop Rear Tub Bolts</td>
+                            <td><span class="td-badge">#T50 Torx</span></td>
+                            <td>6 bolts along cargo bed rails (3 per side)</td>
+                            <td class="td-highlight">88 in-lb &plusmn; 22 (7.3 ft-lb)</td>
+                            <td>Store bolts in marked cargo floor organizer holes; disconnect rear wiper washer hose &amp; wiring harness at left C-pillar.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Hardtop Front Header Bolts</td>
+                            <td><span class="td-badge">#T50 Torx</span></td>
+                            <td>2 vertical bolts above front windshield header</td>
+                            <td class="td-highlight">88 in-lb &plusmn; 22 (7.3 ft-lb)</td>
+                            <td>Remove Green Freedom Panels first to expose the two header bolts under the front lip.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Fold-Down Windshield</td>
+                            <td><span class="td-badge">#T40 Torx + 15mm</span></td>
+                            <td>4 interior header bolts (#T40) + 2 wiper nuts (15mm)</td>
+                            <td class="td-highlight">88 in-lb (#T40) / 18 ft-lb (15mm)</td>
+                            <td>Remove wiper arms with 15mm socket first; fold glass onto hood rubber bumpers and secure with tie-down straps.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Steel Bumper End Caps</td>
+                            <td><span class="td-badge">#T45 Torx</span></td>
+                            <td>7 bolts per removable end cap</td>
+                            <td class="td-highlight">22 ft-lb</td>
+                            <td>Converts full-width Mopar steel bumper into a stubby trail bumper for unobstructed front tire climb clearance.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Rear Camera Bezel Lock</td>
+                            <td><span class="td-badge">#T40 Torx</span></td>
+                            <td>1 security bolt on spare tire center hub</td>
+                            <td class="td-highlight">Snug (Hand Tight)</td>
+                            <td>Must be removed to slide off the backup camera cover and access the 3 spare tire lug nuts.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Road Wheel Lug Nuts</td>
+                            <td><span class="td-badge">22mm Socket</span></td>
+                            <td>5 lug nuts per wheel (M14 &times; 1.50)</td>
+                            <td class="td-highlight">130 ft-lb (176 N&middot;m)</td>
+                            <td>Torque in a star pattern; re-verify lug torque after 50 miles of trail or highway driving.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Tailgate Spare Lug Nuts</td>
+                            <td><span class="td-badge">22mm Socket</span></td>
+                            <td>3 lug nuts on tailgate spare carrier</td>
+                            <td class="td-highlight">59 ft-lb (80 N&middot;m)</td>
+                            <td>Lower torque prevents damaging carrier studs; inspect tailgate hinges periodically with 33" M/T tire weight.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Engine Oil Drain &amp; Filter Cap</td>
+                            <td><span class="td-badge">13mm &amp; 24mm</span></td>
+                            <td>13mm oil pan drain plug / 24mm top filter cap</td>
+                            <td class="td-highlight">20 ft-lb (Drain) / 18 ft-lb (Cap)</td>
+                            <td>Top-mounted cartridge oil filter housing makes trailside or driveway oil changes clean and accessible.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03. 3.6L PENTASTAR V6 ENGINE BAY DIAGRAM & FUSE GUIDE -->
+    <section class="section-block bg-dark" id="engine-bay">
+        <div class="section-inner">
+            <span class="eyebrow">03 // Under-Hood Technical Schematic</span>
+            <h2 class="section-heading">3.6L Pentastar® V6 Engine Bay &amp; PDC Fuse Guide</h2>
+            <p class="section-subcopy">
+                Top-down service layout identifying every fluid reservoir, filtration intake, battery sensor, dipstick, and critical Power Distribution Center (PDC) circuit on the 3.6L V6 Wrangler JL.
+            </p>
+
+            <div class="engine-showcase">
+                <div class="engine-showcase-bar">
+                    <span>3.6L Pentastar® V6 Compartment (Operator Top-Down View)</span>
+                    <span style="color: var(--jeep-gold);">Front Grille &amp; Radiator &darr;</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 960 540" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" style="font-family: 'Inter', -apple-system, sans-serif;">
+                        <defs>
+                            <pattern id="jeepGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b1d21" stroke-width="1"/>
+                            </pattern>
+                        </defs>
+                        <rect width="960" height="540" fill="#111214"/>
+                        <rect width="960" height="540" fill="url(#jeepGrid)"/>
+
+                        <!-- Engine Bay Outer Frame -->
+                        <rect x="60" y="28" width="840" height="464" rx="10" fill="#17191c" stroke="#363a40" stroke-width="2"/>
+                        
+                        <!-- Firewall -->
+                        <rect x="60" y="28" width="840" height="30" fill="#23262b" stroke="#363a40"/>
+                        <text x="480" y="47" fill="#d1d5db" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="2">FIREWALL / WINDSHIELD COWL (REAR OF ENGINE BAY)</text>
+
+                        <!-- Front Grille / Radiator -->
+                        <rect x="130" y="458" width="700" height="34" fill="#23262b" stroke="#454a52"/>
+                        <text x="480" y="479" fill="#ffba00" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="2">RADIATOR CORE SUPPORT &amp; 7-SLOT GRILLE (FRONT OF VEHICLE)</text>
+
+                        <!-- Side Indicators -->
+                        <text x="34" y="260" fill="#9ca3af" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(-90 34,260)" letter-spacing="2">PASSENGER SIDE (RIGHT)</text>
+                        <text x="926" y="260" fill="#9ca3af" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(90 926,260)" letter-spacing="2">DRIVER SIDE (LEFT)</text>
+
+                        <!-- PASSENGER SIDE (LEFT IN TOP-DOWN VIEW) -->
+                        <!-- 1. Main 12V AGM Battery -->
+                        <rect x="88" y="78" width="170" height="106" rx="6" fill="#202328" stroke="#ef4444" stroke-width="2"/>
+                        <text x="173" y="104" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">12V AGM BATTERY</text>
+                        <text x="173" y="122" fill="#f87171" font-size="10" font-weight="700" text-anchor="middle">[+ RED]  /  [- IBS SENSOR]</text>
+                        <text x="173" y="139" fill="#9ca3af" font-size="9.5" text-anchor="middle">Aux ESS Battery Below</text>
+                        <circle cx="106" cy="94" r="12" fill="#ef4444"/>
+                        <text x="106" y="98" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">1</text>
+
+                        <!-- 2. PDC Fuse Box -->
+                        <rect x="88" y="198" width="170" height="126" rx="6" fill="#202328" stroke="#ffba00" stroke-width="2"/>
+                        <text x="173" y="225" fill="#ffba00" font-size="11" font-weight="800" text-anchor="middle">PDC FUSE BOX</text>
+                        <text x="173" y="243" fill="#d1d5db" font-size="9.5" text-anchor="middle">Fuses F01–F113 &amp; Relays</text>
+                        <text x="173" y="259" fill="#9ca3af" font-size="9.5" text-anchor="middle">High-Current PCR Array</text>
+                        <circle cx="106" cy="214" r="12" fill="#ffba00"/>
+                        <text x="106" y="218" fill="#111111" font-size="11" font-weight="800" text-anchor="middle">2</text>
+
+                        <!-- 3. Engine Air Cleaner Box -->
+                        <rect x="88" y="338" width="175" height="102" rx="6" fill="#202328" stroke="#38bdf8" stroke-width="2"/>
+                        <text x="175" y="365" fill="#38bdf8" font-size="11" font-weight="800" text-anchor="middle">AIR CLEANER BOX</text>
+                        <text x="175" y="383" fill="#d1d5db" font-size="9.5" text-anchor="middle">Dry Paper Panel Filter</text>
+                        <text x="175" y="399" fill="#9ca3af" font-size="9.5" text-anchor="middle">High Fender Intake (~30")</text>
+                        <circle cx="106" cy="354" r="12" fill="#38bdf8"/>
+                        <text x="106" y="358" fill="#111111" font-size="11" font-weight="800" text-anchor="middle">3</text>
+
+                        <!-- Intake Duct -->
+                        <path d="M 263 386 L 366 386 L 366 346" fill="none" stroke="#38bdf8" stroke-width="14" stroke-linecap="round"/>
+                        <text x="315" y="372" fill="#38bdf8" font-size="9.5" font-weight="700" text-anchor="middle">INTAKE DUCT</text>
+
+                        <!-- CENTER ENGINE: 3.6L PENTASTAR V6 -->
+                        <rect x="335" y="102" width="290" height="244" rx="10" fill="#1d2024" stroke="#9ca3af" stroke-width="2"/>
+                        <text x="480" y="130" fill="#ffffff" font-size="13" font-weight="800" text-anchor="middle">3.6L PENTASTAR® V6</text>
+                        <text x="480" y="148" fill="#9ca3af" font-size="10" font-weight="600" text-anchor="middle">24V DOHC VVT &bull; UPPER INTAKE PLENUM</text>
+
+                        <!-- 4. Cartridge Oil Filter Cap -->
+                        <circle cx="480" cy="182" r="22" fill="#111214" stroke="#34d399" stroke-width="2"/>
+                        <text x="480" y="186" fill="#34d399" font-size="9.5" font-weight="800" text-anchor="middle">24mm</text>
+                        <circle cx="445" cy="168" r="11" fill="#34d399"/>
+                        <text x="445" y="172" fill="#111111" font-size="10.5" font-weight="800" text-anchor="middle">4</text>
+                        <text x="480" y="217" fill="#34d399" font-size="9.5" font-weight="700" text-anchor="middle">CARTRIDGE OIL FILTER</text>
+
+                        <!-- 5. Engine Oil Fill Cap -->
+                        <circle cx="565" cy="245" r="20" fill="#111214" stroke="#ffba00" stroke-width="2"/>
+                        <text x="565" y="249" fill="#ffba00" font-size="9.5" font-weight="800" text-anchor="middle">0W-20</text>
+                        <circle cx="592" cy="228" r="11" fill="#ffba00"/>
+                        <text x="592" y="232" fill="#111111" font-size="10.5" font-weight="800" text-anchor="middle">5</text>
+                        <text x="565" y="277" fill="#ffba00" font-size="9.5" font-weight="700" text-anchor="middle">OIL FILL CAP</text>
+
+                        <!-- 6. Yellow Oil Dipstick -->
+                        <rect x="548" y="295" width="62" height="28" rx="4" fill="#2e2712" stroke="#facc15" stroke-width="2"/>
+                        <text x="579" y="313" fill="#facc15" font-size="9.5" font-weight="800" text-anchor="middle">DIPSTICK</text>
+                        <circle cx="616" cy="292" r="11" fill="#facc15"/>
+                        <text x="616" y="296" fill="#111111" font-size="10.5" font-weight="800" text-anchor="middle">6</text>
+
+                        <!-- 7. Throttle Body -->
+                        <rect x="352" y="304" width="76" height="32" rx="4" fill="#111214" stroke="#38bdf8" stroke-width="1.8"/>
+                        <text x="390" y="324" fill="#38bdf8" font-size="9" font-weight="800" text-anchor="middle">THROTTLE</text>
+                        <circle cx="348" cy="300" r="11" fill="#38bdf8"/>
+                        <text x="348" y="304" fill="#111111" font-size="10.5" font-weight="800" text-anchor="middle">7</text>
+
+                        <!-- Cooling Fan -->
+                        <rect x="360" y="376" width="240" height="64" rx="6" fill="#181a1e" stroke="#454a52" stroke-width="1.5"/>
+                        <text x="480" y="404" fill="#d1d5db" font-size="10" font-weight="700" text-anchor="middle">ELECTRIC COOLING FAN &amp; SHROUD</text>
+                        <text x="480" y="421" fill="#9ca3af" font-size="9" text-anchor="middle">212°F (100°C) Thermostat &bull; High-Speed Relay</text>
+
+                        <!-- DRIVER SIDE (RIGHT IN TOP-DOWN VIEW) -->
+                        <!-- 8. Brake Fluid -->
+                        <rect x="692" y="74" width="180" height="82" rx="6" fill="#202328" stroke="#ef4444" stroke-width="2"/>
+                        <text x="782" y="100" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">BRAKE FLUID</text>
+                        <text x="782" y="117" fill="#f87171" font-size="9.5" font-weight="600" text-anchor="middle">Mopar DOT 3 (Master Cyl)</text>
+                        <text x="782" y="132" fill="#9ca3af" font-size="9" text-anchor="middle">Flush Every 2 Years</text>
+                        <circle cx="854" cy="90" r="12" fill="#ef4444"/>
+                        <text x="854" y="94" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">8</text>
+
+                        <!-- 9. Coolant Reservoir -->
+                        <rect x="692" y="170" width="180" height="92" rx="6" fill="#202328" stroke="#34d399" stroke-width="2"/>
+                        <text x="782" y="196" fill="#34d399" font-size="11" font-weight="800" text-anchor="middle">COOLANT RESERVOIR</text>
+                        <text x="782" y="213" fill="#d1d5db" font-size="9.5" text-anchor="middle">Mopar OAT 10-Yr / 150k Mi</text>
+                        <text x="782" y="229" fill="#f87171" font-size="8.5" font-weight="700" text-anchor="middle">DO NOT OPEN WHEN HOT</text>
+                        <circle cx="854" cy="186" r="12" fill="#34d399"/>
+                        <text x="854" y="190" fill="#111111" font-size="11" font-weight="800" text-anchor="middle">9</text>
+
+                        <!-- 10. Power Steering -->
+                        <rect x="692" y="276" width="180" height="76" rx="6" fill="#202328" stroke="#38bdf8" stroke-width="2"/>
+                        <text x="782" y="302" fill="#38bdf8" font-size="11" font-weight="800" text-anchor="middle">POWER STEERING</text>
+                        <text x="782" y="319" fill="#d1d5db" font-size="9.5" text-anchor="middle">EHPS Electric Pump Fluid</text>
+                        <circle cx="854" cy="292" r="12" fill="#38bdf8"/>
+                        <text x="854" y="296" fill="#111111" font-size="11" font-weight="800" text-anchor="middle">10</text>
+
+                        <!-- 11. Washer Fluid -->
+                        <rect x="692" y="366" width="180" height="74" rx="6" fill="#202328" stroke="#60a5fa" stroke-width="2"/>
+                        <text x="782" y="393" fill="#60a5fa" font-size="11" font-weight="800" text-anchor="middle">WASHER RESERVOIR</text>
+                        <text x="782" y="410" fill="#d1d5db" font-size="9.5" text-anchor="middle">Blue Cap &bull; Freeze-Rated</text>
+                        <circle cx="854" cy="382" r="12" fill="#60a5fa"/>
+                        <text x="854" y="386" fill="#111111" font-size="11" font-weight="800" text-anchor="middle">11</text>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="card-grid-2" style="margin-bottom: 2.5rem;">
+                <article class="jeep-card">
+                    <span class="card-pill pill-gold">Callouts 1 – 6</span>
+                    <h3>Passenger Side &amp; Engine Block</h3>
+                    <ul class="feature-list">
+                        <li><strong>[1] Main 12V AGM Battery &amp; IBS:</strong> Passenger firewall; Intelligent Battery Sensor (IBS) monitors state-of-charge on negative terminal. Auxiliary ESS battery mounts underneath in fender well.</li>
+                        <li><strong>[2] Power Distribution Center (PDC):</strong> Forward of battery; houses micro/mini blade fuses, cartridge fuses, and the High-Current Power Connection Relay (PCR) array.</li>
+                        <li><strong>[3] Engine Air Cleaner Box:</strong> High-mounted passenger fender intake (~30" static waterline). Inspect paper element immediately after dusty desert runs or water crossings.</li>
+                        <li><strong>[4] Cartridge Oil Filter Housing:</strong> Top-center 24mm hex cap; replace both cap O-rings at every oil service.</li>
+                        <li><strong>[5] Engine Oil Fill Cap:</strong> Driver-side valve cover; labeled <strong>SAE 0W-20</strong> (5.0 quarts / 4.7 L with filter).</li>
+                        <li><strong>[6] Yellow Oil Dipstick:</strong> Driver side of block; check on level ground 5 minutes after engine shutdown within crosshatched safe zone.</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-green">Callouts 7 – 11</span>
+                    <h3>Intake &amp; Driver-Side Reservoirs</h3>
+                    <ul class="feature-list">
+                        <li><strong>[7] Electronic Throttle Body:</strong> Front-passenger corner of upper composite intake plenum; clean butterfly bore if rough idle occurs after dusty trails.</li>
+                        <li><strong>[8] Brake Fluid Reservoir:</strong> Driver-side firewall master cylinder; requires <strong>Mopar DOT 3</strong> fluid (flush every 2 years).</li>
+                        <li><strong>[9] Pressurized Coolant Reservoir:</strong> Driver-side inner fender; uses <strong>Mopar OAT</strong> 10-year/150,000-mile coolant (purple/pink). Never mix with HOAT coolant.</li>
+                        <li><strong>[10] EHPS Power Steering Reservoir:</strong> Driver-side mid-fender Electro-Hydraulic Power Steering pump; uses Mopar Electric Steering Pump Fluid.</li>
+                        <li><strong>[11] Windshield Washer Reservoir:</strong> Driver-side front corner (blue cap); fill with -20°F or lower de-icer fluid before winter mountain trips.</li>
+                    </ul>
+                </article>
+            </div>
+
+            <h3 style="font-family: var(--font-display); font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--jeep-gold); margin-bottom: 1rem;">Critical Power Distribution Center (PDC) Fuses Quick-Reference</h3>
+            <div class="table-container">
+                <table class="jeep-table">
+                    <thead>
+                        <tr>
+                            <th>Fuse Slot</th>
+                            <th>Amperage &amp; Type</th>
+                            <th>Protected Circuit / System</th>
+                            <th>Field Diagnostic Note</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td-bold">F02</td>
+                            <td><span class="td-badge">40A Cartridge</span></td>
+                            <td>Starter Motor Solenoid</td>
+                            <td>Inspect first if dash illuminates normally but engine will not crank.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F11</td>
+                            <td><span class="td-badge">30A Cartridge</span></td>
+                            <td>Drive Train Control Module (DTCM) / 4WD</td>
+                            <td>Powers transfer case shift actuator and axle locker relays.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F25</td>
+                            <td><span class="td-badge">25A Micro</span></td>
+                            <td>Fuel Pump Motor</td>
+                            <td>Causes crank-no-start condition if blown; keep spare 25A micro fuses in glovebox.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F42</td>
+                            <td><span class="td-badge">20A Micro</span></td>
+                            <td>Electronic Sway Bar Disconnect (Rubicon)</td>
+                            <td>Check if sway bar indicator flashes continuously without disengaging.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F43</td>
+                            <td><span class="td-badge">20A Micro</span></td>
+                            <td>Fuel Injectors &amp; Ignition Coils</td>
+                            <td>Primary engine-run circuit; causes immediate stall if interrupted.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F50 / F51</td>
+                            <td><span class="td-badge">20A / 15A Micro</span></td>
+                            <td>12V Rear Cargo Outlet / Dash Outlet</td>
+                            <td>Dual-slot fuse position toggles between constant battery vs. ignition-switched power (ideal for 12V fridge).</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F72</td>
+                            <td><span class="td-badge">10A Micro</span></td>
+                            <td>Powertrain Control Module (PCM)</td>
+                            <td>Main ECU logic feed; pull briefly only to perform a hard PCM reset.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F92 / F93</td>
+                            <td><span class="td-badge">40A Cartridge</span></td>
+                            <td>Factory Auxiliary Switches 1 &amp; 2</td>
+                            <td>High-amp circuits for A-pillar/roof trail lights, air compressors, or winch solenoids.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F103 / F108</td>
+                            <td><span class="td-badge">15A Micro</span></td>
+                            <td>Factory Auxiliary Switches 3 &amp; 4</td>
+                            <td>Low-amp circuits for rock lights, GMRS radio, or switch triggers.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">F110</td>
+                            <td><span class="td-badge">40A Cartridge</span></td>
+                            <td>Radiator Cooling Fan (High Speed)</td>
+                            <td>Check immediately if coolant temperature climbs rapidly during slow desert crawling.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04. STARTUP & OPTIMAL OPERATING TEMPERATURES -->
+    <section class="section-block" id="thermals">
+        <div class="section-inner">
+            <span class="eyebrow">04 // Thermal Management</span>
+            <h2 class="section-heading">Startup Warm-Up &amp; Optimal Operating Temperatures</h2>
+            <p class="section-subcopy">
+                Monitor live digital temperatures in the instrument cluster <strong>Off-Road Pages / Vehicle Info</strong> screen. At cold startup, idle for <strong>15–30 seconds</strong> to circulate oil, then drive gently below 3,000 RPM until all three fluids reach their optimal operating windows.
+            </p>
+
+            <div class="table-container">
+                <table class="jeep-table">
+                    <thead>
+                        <tr>
+                            <th>System / Fluid</th>
+                            <th>Cold Start Threshold</th>
+                            <th>Ready for Normal Load</th>
+                            <th>Optimal Operating Band</th>
+                            <th>High-Load / Warning Limit</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td-bold">3.6L Engine Coolant</td>
+                            <td>&lt; 100°F (38°C)<br><span style="font-size: 0.78rem; color: var(--jeep-text-muted);">Block heater advised below -22°F (-30°C)</span></td>
+                            <td><span class="td-badge">160°F – 185°F</span></td>
+                            <td class="td-highlight">195°F – 220°F (91°C – 104°C)</td>
+                            <td class="td-warn">&gt; 235°F (113°C) Caution<br>&gt; 245°F (118°C) Redline / Chime</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Engine Oil (SAE 0W-20)</td>
+                            <td>&lt; 100°F (38°C)<br><span style="font-size: 0.78rem; color: var(--jeep-text-muted);">Warms 5–10 mins slower than coolant</span></td>
+                            <td><span class="td-badge">150°F – 175°F</span></td>
+                            <td class="td-highlight">195°F – 230°F (91°C – 110°C)</td>
+                            <td class="td-warn">&gt; 255°F (124°C) High Thermal Stress<br>&gt; 270°F (132°C) Stop &amp; Cool</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">850RE 8-Speed Transmission</td>
+                            <td>&lt; 70°F (21°C)<br><span style="font-size: 0.78rem; color: var(--jeep-text-muted);">Delays 7th/8th shifts below 0°F (-18°C)</span></td>
+                            <td><span class="td-badge">120°F – 145°F</span></td>
+                            <td class="td-highlight">160°F – 195°F (71°C – 91°C)</td>
+                            <td class="td-warn">&gt; 220°F (104°C) Shift to 4L on climbs<br>&gt; 240°F (116°C) Overheat Warning</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 05. CAPABILITY: TRANSFER CASE (2H/4H/4L) & TRAIL ELECTRONICS -->
+    <section class="section-block bg-offwhite" id="capability">
+        <div class="section-inner">
+            <span class="eyebrow">05 // Legendary 4x4 Systems</span>
+            <h2 class="section-heading">Transfer Case Modes (2H / 4H / 4L) &amp; Trail Tech</h2>
+            <p class="section-subcopy">
+                Understanding exact shift speeds, axle torque splits, Electronic Stability Control (ESC) thresholds, lockers, and manual downshift limits protects your drivetrain on technical trails.
+            </p>
+
+            <div class="table-container">
+                <table class="jeep-table">
+                    <thead>
+                        <tr>
+                            <th>Transfer Case Mode</th>
+                            <th>Torque Split &amp; Gear Ratio</th>
+                            <th>When to Engage</th>
+                            <th>Shift Procedure &amp; Speed Ceiling</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td-bold">2H (2WD High)</td>
+                            <td><span class="td-badge">100% Rear (1.00:1)</span></td>
+                            <td>Dry pavement, highway cruising, and hard-packed dry dirt roads with full traction.</td>
+                            <td>Default operating mode; no speed limit.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">4H AUTO (Selec-Trac®)</td>
+                            <td><span class="td-badge">Variable F/R (1.00:1)</span></td>
+                            <td>Patchy snow, rain-slick asphalt, slush, or changing pavement-to-dirt surfaces (if equipped).</td>
+                            <td>Shift on-the-fly up to <strong>45 mph (72 km/h)</strong>. Safe on dry pavement.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">4H PART TIME</td>
+                            <td><span class="td-badge">50/50 Locked (1.00:1)</span></td>
+                            <td>Deep snow, sand, mud, loose gravel, and washboard trails. <strong class="td-warn">NEVER use on dry pavement</strong> (causes severe driveline binding).</td>
+                            <td>Shift on-the-fly up to <strong>45 mph (72 km/h)</strong>.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">N (Neutral)</td>
+                            <td><span class="td-badge">Driveline Disconnected</span></td>
+                            <td>Flat-towing behind a motorhome only.</td>
+                            <td>Vehicle stopped, transmission in N, depress recessed N pinhole button with pen tip.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">4L (4WD Low Range)</td>
+                            <td class="td-highlight">50/50 Locked<br>2.72:1 (Sport/Sahara)<br>4.00:1 (Rubicon)</td>
+                            <td>Steep rock ledges, deep soft desert sand climbs, heavy mud, water fording, and steep descents (keeps 850RE transmission cool).</td>
+                            <td>Roll at <strong>2–3 mph (3–5 km/h)</strong>, shift transmission to <strong>N</strong>, pull firmly into 4L, return to D. <strong>Max speed: 25 mph (40 km/h)</strong>.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card-grid-3">
+                <article class="jeep-card">
+                    <span class="card-pill pill-gold">Traction Control</span>
+                    <h3>Electronic Stability Control (ESC)</h3>
+                    <ul class="feature-list">
+                        <li><strong>ESC ON:</strong> Default highway and wet-road stability intervention.</li>
+                        <li><strong>ESC PARTIAL OFF (1 Press):</strong> Disables engine power cut so tires can spin in deep snow or sand while retaining Brake Lock Differential (BLD).</li>
+                        <li><strong>ESC FULL OFF (Hold 5s in 4L):</strong> Automatically shuts off stability intervention in 4L for technical rock crawling.</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-green">Rubicon Hardware</span>
+                    <h3>Tru-Lok® Lockers &amp; Sway Bar</h3>
+                    <ul class="feature-list">
+                        <li><strong>Tru-Lok® Differentials:</strong> Engage ONLY in <strong>4L</strong> under 10 mph. Lock Rear first; lock Front only on straight climbs (widens turning radius).</li>
+                        <li><strong>SmartBar Disconnect:</strong> Disengages front sway bar in <strong>4H or 4L</strong> below <strong>18 mph (29 km/h)</strong> for +25% front wheel articulation; auto-reconnects above 18 mph.</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-dark">Descent &amp; Shifting</span>
+                    <h3>Hill Descent &amp; Manual Limits</h3>
+                    <ul class="feature-list">
+                        <li><strong>Hill Descent Control (HDC):</strong> Works in <strong>4L</strong> below 20 mph; adjust descent speed (0.6–5 mph) via +/- AutoStick shifter.</li>
+                        <li><strong>Manual Downshift Max Speeds:</strong><br>1st: 25 mph &bull; 2nd: 40 mph &bull; 3rd: 55 mph &bull; 4th: 70 mph &bull; 5th: 85 mph &bull; 6th: 100 mph</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 06. TERRAIN TIRE PRESSURE (PSI), DESERT, SNOW & WATER FORDING -->
+    <section class="section-block" id="terrain-psi">
+        <div class="section-inner">
+            <span class="eyebrow">06 // Terrain &amp; Extreme Environments</span>
+            <h2 class="section-heading">Tire Pressure (PSI), Desert, Snow &amp; Water Fording</h2>
+            <p class="section-subcopy">
+                Dialing in cold tire pressure for your 33" Toyo Open Country M/T tires dramatically improves traction, ride comfort, and flotation across changing surfaces.
+            </p>
+
+            <div class="table-container">
+                <table class="jeep-table">
+                    <thead>
+                        <tr>
+                            <th>Surface / Trail Condition</th>
+                            <th>Target Cold PSI (33" Toyo M/T)</th>
+                            <th>TPMS Warning Behavior</th>
+                            <th>Driving Technique &amp; Precautions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td-bold">Highway / Paved Roads</td>
+                            <td class="td-highlight">35 – 37 PSI (Placard)</td>
+                            <td>Normal (Light Off)</td>
+                            <td>Measure cold (parked &ge; 3 hours). Load Range E 33" Toyo M/Ts ride stiffly above 38 PSI.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Gravel &amp; Washboard Dirt</td>
+                            <td><span class="td-badge">25 – 28 PSI</span></td>
+                            <td>Chime triggers near ~28 PSI</td>
+                            <td>Smooths high-frequency washboard chatter, protects shock valving, and resists stone punctures.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Packed Snow &amp; Ice</td>
+                            <td><span class="td-badge">22 – 26 PSI</span></td>
+                            <td>TPMS light active</td>
+                            <td>Increases tread footprint for bite; apply smooth throttle and brake early in a straight line.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Mud &amp; Deep Wet Snow</td>
+                            <td><span class="td-badge">18 – 22 PSI</span></td>
+                            <td>TPMS light active</td>
+                            <td>Lets tread lugs flex to eject packed mud and snow; maintain steady momentum in 4H Part Time or 4L.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Technical Rock Crawling</td>
+                            <td class="td-highlight">14 – 18 PSI</td>
+                            <td>TPMS light active</td>
+                            <td>Conforms tire carcass over sharp ledges; avoid aggressive steering snaps to prevent bead unseating without beadlocks.</td>
+                        </tr>
+                        <tr>
+                            <td class="td-bold">Soft Deep Desert Sand</td>
+                            <td class="td-highlight">12 – 15 PSI</td>
+                            <td>TPMS light active</td>
+                            <td>Elongates contact patch for flotation across dunes and washes. Avoid sharp high-speed turns below 15 PSI.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Interactive Ambient Temperature PSI Calculator -->
+            <div class="widget-box">
+                <div>
+                    <div class="widget-title">Ambient Temperature PSI Drift Calculator (~1 PSI per 12°F)</div>
+                    <div class="widget-sub">Estimate pressure drop when driving from warm desert valleys into freezing high-country snow.</div>
+                </div>
+                <div class="widget-inputs">
+                    <label class="widget-field">Start PSI
+                        <input type="number" id="psi-start" value="36" min="5" max="60">
+                    </label>
+                    <label class="widget-field">Start Temp (°F)
+                        <input type="number" id="temp-start" value="95" min="-40" max="130">
+                    </label>
+                    <label class="widget-field">Destination (°F)
+                        <input type="number" id="temp-end" value="23" min="-40" max="130">
+                    </label>
+                    <div class="widget-result" id="psi-result">EST. PSI: 30.0 PSI (-6.0 PSI)</div>
+                </div>
+            </div>
+
+            <div class="card-grid-3" style="margin-top: 2rem;">
+                <article class="jeep-card">
+                    <span class="card-pill pill-gold">Desert Heat Ops</span>
+                    <h3>High-Ambient &amp; Overheating Protocol</h3>
+                    <ul class="feature-list">
+                        <li><strong>Overheating Recovery:</strong> Pull off trail, leave engine idling in <strong>Park (P)</strong> (do NOT shut off immediately—keeps coolant circulating), turn A/C OFF, and blast cabin heater on MAX HEAT.</li>
+                        <li><strong>Transmission Cooling:</strong> Engage <strong>4L</strong> on slow, steep desert grades so the torque converter locks up early and prevents 850RE fluid overheating.</li>
+                        <li><strong>Airflow:</strong> Keep center 7-slot grille unobstructed for radiator cooling.</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-dark">Winter &amp; Ice Ops</span>
+                    <h3>Snow Driving, Rocking &amp; Chains</h3>
+                    <ul class="feature-list">
+                        <li><strong>Stuck Rocking Limit:</strong> Alternate D and R gently at low RPM; limit rocking to <strong>5–10 seconds</strong> per cycle to protect 850RE transmission clutches.</li>
+                        <li><strong>Snow Chains (33" M/T):</strong> Fit on <strong>rear axle</strong> only, select deep-lug M/T sizing, stay under <strong>30 mph</strong>, and re-tighten after 0.5 miles.</li>
+                        <li><strong>Black Ice:</strong> Turn off Cruise Control immediately; steer smoothly without abrupt braking.</li>
+                    </ul>
+                </article>
+
+                <article class="jeep-card">
+                    <span class="card-pill pill-red">Water Submersion</span>
+                    <h3>30-Inch / 5 MPH Fording Rules</h3>
+                    <ul class="feature-list">
+                        <li><strong>Max Depth &amp; Speed:</strong> <strong>30 inches (76 cm)</strong> max water depth at <strong>5 mph (8 km/h)</strong> max speed to maintain a safe bow wave below the fender air intake.</li>
+                        <li><strong>Pre-Crossing:</strong> Walk unknown water crossings first to check current and drop-offs; verify differential breather hoses are attached.</li>
+                        <li><strong>Post-Crossing Check:</strong> Inspect axle differentials, transfer case, transmission, and engine oil for milky water intrusion; lightly drag brakes to dry rotors.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 07. CAPACITIES, FLUIDS, AXLES & REGEARING -->
+    <section class="section-block bg-offwhite" id="specs">
+        <div class="section-inner">
+            <span class="eyebrow">07 // Complete Technical Data</span>
+            <h2 class="section-heading">Capacities, Fluids, Axles &amp; Tire Regearing Matrix</h2>
+            <p class="section-subcopy">
+                Factory fluid volumes, Mopar specifications, towing limits, and axle gear ratio recommendations for 33-inch through 40-inch tire setups.
+            </p>
+
+            <div class="card-grid-2">
+                <div>
+                    <h3 style="font-family: var(--font-display); font-size: 1rem; text-transform: uppercase; margin-bottom: 0.85rem;">Factory Capacities &amp; Mopar Fluid Specs</h3>
+                    <div class="table-container">
+                        <table class="jeep-table">
+                            <thead>
+                                <tr>
+                                    <th>System</th>
+                                    <th>Capacity</th>
+                                    <th>Required Specification</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="td-bold">Fuel Tank (4-Door JLU)</td>
+                                    <td class="td-highlight">21.5 Gal (81.4 L)</td>
+                                    <td>87 Octane Unleaded (~2.5–3.0 gal reserve at low fuel light)</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">Fuel Tank (2-Door JL)</td>
+                                    <td><span class="td-badge">17.5 / 18.5 Gal</span></td>
+                                    <td>87 Octane Unleaded (17.5 gal 2.0T / 18.5 gal 3.6L)</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">3.6L Engine Oil</td>
+                                    <td class="td-highlight">5.0 Qt (4.7 L)</td>
+                                    <td>SAE 0W-20 Full Synthetic (MS-6395 / API SP)</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">3.6L Cooling System</td>
+                                    <td><span class="td-badge">13.3 Qt (12.6 L)</span></td>
+                                    <td>Mopar OAT 10-Yr / 150k Mi (MS.90032)</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">850RE 8-Speed Auto</td>
+                                    <td><span class="td-badge">~8.8 Qt (Dry)</span></td>
+                                    <td>Mopar 8 &amp; 9 Speed ATF (ZF Lifeguard 8)</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">Transfer Case (NV241 / OR)</td>
+                                    <td><span class="td-badge">1.7 – 2.0 Qt</span></td>
+                                    <td>Mopar ATF+4 Automatic Transmission Fluid</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">Front / Rear Differentials</td>
+                                    <td><span class="td-badge">~1.1–1.5 / 1.5–1.9 Qt</span></td>
+                                    <td>SAE 75W-85 Synthetic (Standard) / 75W-140 (Tru-Lok / HD Tow)</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">Towing &amp; Payload (JLU)</td>
+                                    <td class="td-highlight">3,500 lbs Max Tow</td>
+                                    <td>350 lbs max tongue weight; ~850–1,200 lbs payload (check door jamb)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 style="font-family: var(--font-display); font-size: 1rem; text-transform: uppercase; margin-bottom: 0.85rem;">Axle Specs &amp; Tire Size Regearing Chart</h3>
+                    <div class="table-container">
+                        <table class="jeep-table">
+                            <thead>
+                                <tr>
+                                    <th>Tire Diameter</th>
+                                    <th>Daily / Overland</th>
+                                    <th>Heavy Rig / Rock</th>
+                                    <th>Axle &amp; Drivetrain Compatibility</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="td-bold">33" Tires<br><span style="font-size: 0.75rem; color: var(--jeep-trail-green);">(Current Build)</span></td>
+                                    <td class="td-highlight">3.45 (Stock) / 3.73</td>
+                                    <td><span class="td-badge">4.10 (Rubicon)</span></td>
+                                    <td>850RE 8-speed pairs cleanly with 33s on 3.45s; 4.10s restore crisp 8th-gear highway passing with rooftop tent load.</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">35" Tires</td>
+                                    <td><span class="td-badge">4.10 – 4.56</span></td>
+                                    <td class="td-highlight">4.88</td>
+                                    <td>4.56 ideal for 3.6L V6 + 850RE; 4.88 recommended with rooftop tent, bumpers, and overland gear.</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">37" Tires</td>
+                                    <td><span class="td-badge">4.88</span></td>
+                                    <td class="td-highlight">5.13</td>
+                                    <td>Requires Dana 44 (M210/M220) axles, chromoly axle shafts, and ball-joint / housing truss upgrades.</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-bold">38" – 40" Tires</td>
+                                    <td><span class="td-badge">5.13</span></td>
+                                    <td class="td-warn">5.38 (1-Ton Axles)</td>
+                                    <td>Exceeds stock Dana 30/35/44 strength; requires Dana 60 swaps, hydro-assist steering, and 4"+ suspension lift.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="callout-banner">
+                        <strong>Axle Identification &amp; Speedometer Calibration:</strong>
+                        Sport/Sahara JL models use Dana M186 (front) and M200/M220 (rear) axles with 3.45 gears (3.73 optional on Anti-Spin). Rubicon models use wider Dana 44 M210 (front) and M220 (rear) axles with 4.10 gears (58.8:1 to 77.2:1 crawl ratio). Always reprogram tire diameter via Tazer JL Mini or JScan after changing tire or gear sizes so 850RE shift points remain accurate.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Official Brand Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="jeep-wordmark" style="font-size: 1.45rem;">jeep</span>
+                <div class="seven-slot-icon" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span style="font-family: var(--font-display); font-size: 0.78rem; font-weight: 700; color: #ffffff; letter-spacing: 0.06em; text-transform: uppercase;">2018 Wrangler Unlimited (JLU)</span>
+            </div>
+            <div class="footer-copy">
+                Trail-Rated® Off-Road Driver's Guide &amp; Technical Specification Manual &bull; Self-Contained GitHub Pages Build
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const psiStart = document.getElementById('psi-start');
+        const tempStart = document.getElementById('temp-start');
+        const tempEnd = document.getElementById('temp-end');
+        const psiResult = document.getElementById('psi-result');
+
+        function updatePsiCalc() {
+            const p0 = parseFloat(psiStart.value) || 0;
+            const t0 = parseFloat(tempStart.value) || 0;
+            const t1 = parseFloat(tempEnd.value) || 0;
+            const delta = (t1 - t0) / 12.0;
+            const p1 = Math.max(0, p0 + delta);
+            const sign = delta >= 0 ? '+' : '';
+            psiResult.textContent = `EST. PSI: ${p1.toFixed(1)} PSI (${sign}${delta.toFixed(1)} PSI)`;
+        }
+
+        [psiStart, tempStart, tempEnd].forEach(el => el.addEventListener('input', updatePsiCalc));
+    </script>
+</body>
+</html>
